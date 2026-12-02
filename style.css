@@ -232,6 +232,10 @@ h3 { color: var(--cyan); margin-bottom: 0.4rem; }
 
 @media (max-width: 480px) {
   .details { grid-template-columns: 1fr; }
+  .countdown { flex-wrap: nowrap; gap: 0.4rem; }
+  .countdown .unit { min-width: 0; flex: 1 1 0; max-width: 5.5rem; padding: 0.6rem 0.2rem; }
+  .countdown .num { font-size: 1.7rem; }
+  .countdown .label { font-size: 0.62rem; letter-spacing: 0.04em; }
   .details dd { margin-bottom: 0.5rem; }
 }
 

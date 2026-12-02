@@ -80,6 +80,7 @@
 
     <section style="text-align:center">
       <p><a class="btn" href="rsvp.html">RSVP Now</a></p>
+      <p class="countdown-note">Questions? Email Kevin at <a href="mailto:kevin@stubdavis.com">kevin@stubdavis.com</a></p>
     </section>
   </main>
 
@@ -121,7 +122,7 @@
       const ics = [
         'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//stubdavis.com//Party//EN',
         'BEGIN:VEVENT',
-        'UID:adam-50th@stubdavis.com',
+        'UID:adam50-2027@stubdavis.com',   // same event as the invite in the "You're in!" email, so it never shows twice
         'DTSTAMP:' + utc(new Date()),
         'DTSTART:' + utc(start), 'DTEND:' + utc(end),
         'SUMMARY:' + esc(title),
